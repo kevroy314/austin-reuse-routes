@@ -1,0 +1,12 @@
+{
+  "name": "austin-reuse-routes",
+  "version": "1.0.0",
+  "description": "Austin On-Demand Recycling & Disposal Assistant",
+  "scripts": {
+    "build": "docker build -t austin-reuse-routes .",
+    "start": "docker run -p 8501:8501 --env-file .env austin-reuse-routes",
+    "dev": "streamlit run app.py"
+  },
+  "author": "",
+  "license": "ISC"
+} 

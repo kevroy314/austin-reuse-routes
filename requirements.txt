@@ -1,0 +1,8 @@
+streamlit
+openai
+requests
+beautifulsoup4
+python-dotenv
+langchain
+langchain-openai
+langchain-core 
